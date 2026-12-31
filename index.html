@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Krunal Solanki, software developer</title>
+<meta name="description" content="Krunal Solanki is a software developer in New Jersey and the author of OfacMatch, free and open-source sanctions name screening that explains every match.">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' fill='%2310243e'/><rect x='6' y='18' width='20' height='7' fill='%23ffdc3d'/><rect x='6' y='8' width='20' height='4' fill='white'/></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700;800&display=swap">
+<style>
+:root {
+  color-scheme: light dark;
+  --bg: #f2f5f8; --panel: #ffffff; --ink: #10243e; --soft: #4b5d73;
+  --line: #cbd5df; --link: #0b57a8; --mark: #ffdc3d; --mark-ink: #10243e;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg: #0d1826; --panel: #142337; --ink: #eaf0f6; --soft: #a5b4c5;
+    --line: #2c3f56; --link: #8cc4ff;
+  }
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 1.5rem; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink);
+  font: 400 1.0625rem/1.6 "Schibsted Grotesk", "Segoe UI", system-ui, sans-serif;
+}
+.wrap { max-width: 68rem; margin: 0 auto; padding: 0 1.5rem; }
+a { color: var(--link); text-underline-offset: .2em; }
+a:focus-visible, input:focus-visible { outline: 3px solid var(--link); outline-offset: 3px; }
+h1, h2, h3, p { margin: 0; }
+h1, h2, h3 { line-height: 1.12; text-wrap: balance; }
+h2 { font-size: 1.75rem; font-weight: 800; letter-spacing: -.02em; }
+h3 { font-size: 1.1875rem; font-weight: 700; }
+
+header.wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 2rem; padding-block: 1.5rem; }
+header strong { font-weight: 700; }
+nav { display: flex; flex-wrap: wrap; gap: 0 1.5rem; }
+nav a { color: var(--ink); text-decoration: none; padding-block: .25rem; }
+nav a:hover { text-decoration: underline; }
+
+.hero { display: grid; grid-template-columns: 1.1fr 1fr; gap: 3.5rem; align-items: center; padding-block: 4rem 5.5rem; }
+h1 { font-size: clamp(2.5rem, 5.6vw, 4rem); font-weight: 800; letter-spacing: -.035em; }
+h1 mark { background: linear-gradient(transparent 58%, var(--mark) 58% 92%, transparent 92%); color: inherit; }
+@media (prefers-color-scheme: dark) {
+  h1 mark { background: linear-gradient(transparent 84%, var(--mark) 84% 92%, transparent 92%); }
+}
+.hero > div:first-child > p { margin-top: 1.5rem; color: var(--soft); max-width: 34rem; font-size: 1.1875rem; }
+
+.demo { background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 1.5rem; min-width: 0; }
+.demo label { font-weight: 700; display: block; }
+.demo input {
+  width: 100%; margin-top: .6rem; padding: .7rem .8rem; font: inherit; color: var(--ink);
+  background: var(--bg); border: 1px solid var(--soft); border-radius: 4px;
+}
+.pairs { list-style: none; margin: 1.25rem 0 0; padding: 0; min-height: 6.6rem; }
+.pairs li { display: grid; grid-template-columns: 1fr auto 1fr 3rem; gap: .75rem; align-items: baseline; padding: .6rem 0; border-top: 1px solid var(--line); }
+.pairs span { overflow-wrap: anywhere; }
+.pairs .to { color: var(--soft); }
+.pairs .n { text-align: right; font-variant-numeric: tabular-nums; }
+.pairs b { font-weight: 500; background: var(--mark); color: var(--mark-ink); }
+.verdict { font-weight: 700; border-top: 1px solid var(--line); padding-top: .8rem; }
+.note { font-size: .9rem; color: var(--soft); margin-top: .6rem; }
+
+section { padding-block: 4rem; border-top: 1px solid var(--line); }
+.lead { max-width: 42rem; margin-top: 1rem; }
+.lead + .lead { color: var(--soft); }
+.feature { display: grid; grid-template-columns: 1.4fr 1fr; gap: 3.5rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .75rem 1.5rem; align-items: center; margin-top: 1.75rem; }
+.button { background: var(--mark); color: var(--mark-ink); font-weight: 700; text-decoration: none; padding: .7rem 1.1rem; border-radius: 4px; }
+.button:hover { text-decoration: underline; }
+dl { margin: 0; }
+dl div { padding-block: .9rem; border-top: 1px solid var(--line); }
+dl div:first-child { border-top: 0; padding-top: 0; }
+dt { font-size: 2rem; font-weight: 800; letter-spacing: -.02em; line-height: 1.2; }
+dd { margin: .2rem 0 0; color: var(--soft); }
+
+.work { list-style: none; margin: 1.75rem 0 0; padding: 0; }
+.work li { display: grid; grid-template-columns: 1fr 1.6fr 9rem; gap: .4rem 2rem; padding-block: 1.1rem; border-top: 1px solid var(--line); }
+.work p { color: var(--soft); }
+.work .tech { text-align: right; color: var(--soft); }
+
+
+.links { display: flex; flex-wrap: wrap; gap: .5rem 2rem; list-style: none; padding: 0; margin: 1.25rem 0 0; font-size: 1.1875rem; }
+
+@media (max-width: 800px) {
+  .hero, .feature { grid-template-columns: 1fr; gap: 2.5rem; }
+  .hero { padding-block: 2rem 3.5rem; }
+  section { padding-block: 3rem; }
+  .work li { grid-template-columns: 1fr; }
+  .work .tech { text-align: left; }
+}
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="wrap">
+  <strong>Krunal Solanki</strong>
+  <nav aria-label="Main">
+    <a href="#ofacmatch">OfacMatch</a>
+    <a href="#projects">Projects</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</header>
+
+<main class="wrap">
+  <div class="hero">
+    <div>
+      <h1>I build software that <mark>shows its reasoning</mark>.</h1>
+      <p>I’m Krunal Solanki, a software developer in New Jersey. I spent ten years building title and mortgage systems at First American. Now I maintain OfacMatch, an open-source tool for sanctions screening.</p>
+    </div>
+    <div class="demo">
+      <label for="name">Misspell my name</label>
+      <input id="name" value="Solanky, Kroonal" maxlength="60" autocomplete="off" spellcheck="false">
+      <ul class="pairs" id="pairs"></ul>
+      <p class="verdict" id="verdict" aria-live="polite"></p>
+      <p class="note">Highlighted letters differ. This is a small illustration, not the OfacMatch scoring method.</p>
+    </div>
+  </div>
+
+  <section id="ofacmatch" class="feature">
+    <div>
+      <h2>OfacMatch</h2>
+      <p class="lead">Free, open-source name screening against the US Treasury’s sanctions lists. It tells you why each name matched, and it runs on your own machine, so the names you screen stay with you.</p>
+      <p class="lead">I built it because name matching sounds simple until a compliance analyst asks why a name was flagged, or why a misspelled one wasn’t. It comes as a browser tool, REST API, Python client, .NET library, GitHub Action and MCP server.</p>
+      <div class="actions">
+        <a class="button" href="https://krunalsolanki.github.io/ofac-match/">Try it in your browser</a>
+        <a href="https://github.com/krunalsolanki/ofac-match">Source code</a>
+        <a href="https://doi.org/10.5281/zenodo.23930926">Read the paper</a>
+      </div>
+    </div>
+    <dl>
+      <div><dt>4,235 of 4,235</dt><dd>realistic name variations found in a held-out test, at a threshold of 85</dd></div>
+      <div><dt>99.6%</dt><dd>of 2,160 harder variations found, such as nicknames or a wrong first letter</dd></div>
+    </dl>
+  </section>
+
+  <section id="projects">
+    <h2>Other projects</h2>
+    <ul class="work">
+      <li><h3><a href="https://github.com/krunalsolanki/ofac-match-action">OfacMatch Action</a></h3><p>Screens a CSV or JSON list of names in a GitHub workflow and explains each potential match.</p><span class="tech">C#</span></li>
+      <li><h3><a href="https://github.com/krunalsolanki/StackOverFlowNewQuestionsToSlack">Stack Overflow to Slack</a></h3><p>Checks Stack Overflow daily for chosen topics and posts an update to Slack, using Azure Functions.</p><span class="tech">C#</span></li>
+      <li><h3><a href="https://github.com/krunalsolanki/SecureAPI">SecureAPI</a> and <a href="https://github.com/krunalsolanki/SecureClient">SecureClient</a></h3><p>A demo API secured with OpenID through Azure AD, and a client that gets a token and calls it.</p><span class="tech">C#</span></li>
+      <li><h3><a href="https://github.com/krunalsolanki/Dreidel_Spin">Serverless Dreidel</a></h3><p>An entry for the 25 Days of Serverless challenge: an API endpoint that spins a dreidel.</p><span class="tech">C#</span></li>
+    </ul>
+  </section>
+
+
+  <section id="contact">
+    <h2>Find me online</h2>
+    <ul class="links">
+      <li><a href="https://github.com/krunalsolanki">GitHub</a></li>
+      <li><a href="https://www.linkedin.com/in/krunalsolanki">LinkedIn</a></li>
+      <li><a href="https://orcid.org/0009-0008-2350-8196">ORCID</a></li>
+    </ul>
+  </section>
+</main>
+
+<script>
+(function () {
+  var target = ["krunal", "solanki"];
+  var input = document.getElementById("name");
+  var list = document.getElementById("pairs");
+  var verdict = document.getElementById("verdict");
+
+  function parts(s) {
+    return s.normalize("NFD").replace(/\p{M}/gu, "").toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+  }
+  // Edit distance, plus which letters of `a` have no equal partner in `b`.
+  function compare(a, b) {
+    var d = [], i, j;
+    for (i = 0; i <= a.length; i++) {
+      d[i] = [i];
+      for (j = 1; j <= b.length; j++) {
+        d[i][j] = i === 0 ? j : Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      }
+    }
+    var diff = new Set();
+    i = a.length; j = b.length;
+    while (i > 0) {
+      if (j > 0 && a[i - 1] === b[j - 1] && d[i][j] === d[i - 1][j - 1]) { i--; j--; }
+      else if (j > 0 && d[i][j] === d[i - 1][j - 1] + 1) { diff.add(--i); j--; }
+      else if (d[i][j] === d[i - 1][j] + 1) { diff.add(--i); }
+      else { j--; }
+    }
+    return { score: 1 - d[a.length][b.length] / Math.max(a.length, b.length), diff: diff };
+  }
+  function cell(cls, text) {
+    var s = document.createElement("span");
+    s.className = cls; s.textContent = text;
+    return s;
+  }
+  function render() {
+    var typed = parts(input.value).slice(0, 6);
+    list.textContent = "";
+    if (!typed.length) { verdict.textContent = "Type a name to compare."; return; }
+
+    var all = [];
+    typed.forEach(function (t, i) {
+      target.forEach(function (g, j) { all.push({ i: i, j: j, r: compare(t, g) }); });
+    });
+    all.sort(function (x, y) { return y.r.score - x.r.score; });
+    var byTyped = {}, used = {};
+    all.forEach(function (p) {
+      if (byTyped[p.i] || used[p.j] || p.r.score < 0.4) return;
+      byTyped[p.i] = p; used[p.j] = true;
+    });
+
+    var sum = 0;
+    typed.forEach(function (t, i) {
+      var p = byTyped[i], li = document.createElement("li"), left = cell("", "");
+      Array.from(t).forEach(function (ch, k) {
+        var el = document.createElement(p && p.r.diff.has(k) ? "b" : "span");
+        el.textContent = ch; left.appendChild(el);
+      });
+      li.appendChild(left);
+      li.appendChild(cell("to", "→"));
+      li.appendChild(cell("", p ? target[p.j] : "no match"));
+      li.appendChild(cell("n", p ? Math.round(p.r.score * 100) + "%" : "0%"));
+      list.appendChild(li);
+      if (p) sum += p.r.score;
+    });
+    var total = Math.round(100 * sum / Math.max(typed.length, target.length));
+    verdict.textContent = total + "% alike. " +
+      (total === 100 ? "That’s me, spelled correctly." : total >= 70 ? "Probably me." : total >= 40 ? "Possibly me. A person should check." : "Probably someone else.");
+  }
+  input.addEventListener("input", render);
+  render();
+})();
+</script>
+</body>
+</html>
